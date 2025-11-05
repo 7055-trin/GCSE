@@ -1,0 +1,15 @@
+n1 = input()
+n2 = n1%2
+if n2 == 0 :
+  print("your number is even")
+else:
+
+  print("your number is odd")
+
+a1 = int(input())
+if a1 >= 18:
+  print("you are an adult")
+else:
+  print("you are a minor")
+
+
