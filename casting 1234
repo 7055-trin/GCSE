@@ -1,0 +1,15 @@
+n1 = int(input())
+n2 = int(input())
+n3 = n1 + n2
+print(n3)
+
+n1 = input()
+n2 = input()
+n3 = input()
+n4 = float(n1) + float(n2) + float(n2)
+print(n4/3)
+
+t1 = float(input())
+ft1=((t1*9/5) + 32)
+print(ft1)
+
